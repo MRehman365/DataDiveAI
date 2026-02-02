@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DataDiveAI</title>
+   <link rel="stylesheet" href="./css/style.css"/>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+</head>
+<body>
+    <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <div class="logo-icon">D</div>
+        <div>
+          <strong>DataDiveAI</strong>
+          <span>powered by SHP</span>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#sandbox">Sandbox</a>
+      </nav>
+
+      <a href="#" class="btn-demo">Book a Demo</a>
+
+      <!-- Hamburger Menu -->
+      <button class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#sandbox">Sandbox</a>
+      <a href="#" class="btn-demo">Book a Demo</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" data-aos="fade-up">
+    <div class="badge" data-aos="fade-in">
+      <span class="dot"></span>
+      AI-Powered Social Intelligence
+    </div>
+
+    <h1 data-aos="fade-up" data-aos-delay="100">
+      Deep Dive Into <br />
+      <span>Social Intelligence.</span>
+    </h1>
+
+    <p class="subtitle" data-aos="fade-up" data-aos-delay="200">
+      Our proprietary <strong>SmartSearch technology</strong> tracks topics in real-time
+      across every social platform. <strong>AI extracts the insights that matter.</strong>
+    </p>
+
+    <button class="hero-btn" data-aos="fade-up" data-aos-delay="300">Book a Demo</button>
+
+    <div class="features-row" data-aos="fade-up" data-aos-delay="400">
+      <div><i style="color: green;" class="fas fa-check"></i> No credit card required</div>
+      <div><i style="color: yellow;" class="fas fa-star"></i> <i style="color: yellow;" class="fas fa-star"></i> <i style="color: yellow;" class="fas fa-star"></i> <i style="color: yellow;" class="fas fa-star"></i> <i style="color: yellow;" class="fas fa-star"></i> <span>4.9 Rating</span></div>
+      <div><i style="color: #7678f3;" class="fas fa-bolt"></i> Setup in minutes</div>
+    </div>
+  </section>
+
+
+  <!-- 2nd section -->
+   <section class="sandbox" id="sandbox" data-aos="fade-up">
+    <div class="container">
+
+  <div class="sandbox-badge" data-aos="fade-up"><i class="fas fa-bolt"></i> Sandbox</div>
+
+  <h2 data-aos="fade-up" data-aos-delay="100">Try it For Yourself</h2>
+  <p class="subtitle" data-aos="fade-up" data-aos-delay="200">Talk to a Trending Topic Below</p>
+
+  <!-- Tabs -->
+  <div class="tabs" data-aos="fade-up" data-aos-delay="300">
+    <button class="tab active">Reputation Management</button>
+    <button class="tab">SmartSearch: B2B Sales</button>
+    <button class="tab">Industry Report: Top 100 PR Firms</button>
+  </div>
+
+  <!-- Card -->
+  <div class="card">
+
+    <h3>Reputation Management</h3>
+    <p class="hint">Try asking one of these questions or type your own below</p>
+
+    <!-- Questions -->
+    <div class="questions">
+      <div class="question" onclick="showAnswer(0)">
+        <i class="fas fa-comment"></i> What are people saying about EY's workplace culture?
+      </div>
+      <div class="question" onclick="showAnswer(1)">
+        <i class="fas fa-comment"></i> Show me recent sentiment trends for Ernst & Young
+      </div>
+      <div class="question" onclick="showAnswer(2)">
+        <i class="fas fa-comment"></i> What are the main concerns mentioned in EY discussions?
+      </div>
+      <div class="question" onclick="showAnswer(3)">
+        <i class="fas fa-comment"></i> How does EY's reputation compare to competitors?
+      </div>
+      <div class="question" onclick="showAnswer(4)">
+        <i class="fas fa-comment"></i> What are the most discussed topics about EY this week?
+      </div>
+    </div>
+
+    <!-- Chat -->
+    <div class="chat" id="chat"></div>
+
+    <!-- Input -->
+    <div class="input-box">
+      <input type="text" placeholder="Ask a question about this topic..." />
+      <button>➤</button>
+    </div>
+
+    <p class="note">This is a demo simulation. Real product provides live data analysis.</p>
+
+  </div>
+  </div>
+
+</section>
+
+
+<!-- section 3 -->
+   <section class="monitoring" data-aos="fade-up">
+    <p class="monitoring-text" data-aos="fade-up">
+      Enterprise-grade monitoring across professional networks and media channels
+    </p>
+
+    <div class="platforms" data-aos="fade-up" data-aos-delay="200">
+      <div class="platform">
+        <span class="icon"><i class="fab fa-x-twitter"></i></span>
+        <span>Twitter/X</span>
+      </div>
+
+      <div class="platform">
+        <span class="icon"><i class="fab fa-linkedin"></i></span>
+        <span>LinkedIn</span>
+      </div>
+
+      <div class="platform">
+        <span class="icon"><i class="fab fa-facebook"></i></span>
+        <span>Facebook</span>
+      </div>
+
+      <div class="platform">
+        <span class="icon"><i class="fas fa-newspaper"></i></span>
+        <span>News Sites</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- secton 4 -->
+
+  <section class="data-enrichment-section" data-aos="fade-up">
+  <div class="data-enrichment-container">
+
+    <!-- Badge -->
+    <div class="data-enrichment-badge" data-aos="fade-up">
+      <span class="badge-icon"><i class="fas fa-square"></i></span>
+      <span class="badge-text">Data Enrichment</span>
+    </div>
+
+    <!-- Heading -->
+    <h1 class="data-enrichment-title" data-aos="fade-up" data-aos-delay="100">
+      Where Social Listening Meets <br />
+      <span>Data Enrichment</span>
+    </h1>
+
+    <!-- Description -->
+    <p class="data-enrichment-description" data-aos="fade-up" data-aos-delay="200">
+      Data enrichment helps you understand the <strong>who</strong> and the
+      <strong>why</strong>. By enriching the users who are talking about a
+      specific topic, you gain deeper insights into geographic regions,
+      company sizes, industries, and more. It's not just what they're
+      saying—it's understanding the full context.
+    </p>
+
+    <!-- Divider Line -->
+    <div class="data-enrichment-divider" data-aos="fade-up" data-aos-delay="300">
+      <span class="divider-line"></span>
+
+      <!-- Circle -->
+      <div class="data-enrichment-circle">
+        <span class="circle-top">Social Listening</span>
+        <span class="circle-plus">+</span>
+        <span class="circle-bottom">Data Enrichment</span>
+      </div>
+
+      <span class="divider-line"></span>
+    </div>
+
+  </div>
+</section>
+
+<!-- section 5 -->
+
+<section class="enrichment-features-section" data-aos="fade-up">
+  <div class="enrichment-features-container">
+
+    <!-- Cards -->
+    <div class="enrichment-cards-grid">
+
+      <div class="enrichment-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="enrichment-icon">
+          <!-- Location Icon -->
+          <i class="fas fa-map-location-dot"></i>
+        </div>
+        <h3>Geographic Intelligence</h3>
+        <p>
+          Understand which regions are most engaged with your topics and tailor
+          your strategy accordingly.
+        </p>
+      </div>
+
+      <div class="enrichment-card">
+        <div class="enrichment-icon">
+          <!-- Building Icon -->
+          <i class="fas fa-building"></i>
+        </div>
+        <h3>Company Size & Type</h3>
+        <p>
+          Identify whether startups, SMBs, or enterprises are driving the
+          conversation.
+        </p>
+      </div>
+
+      <div class="enrichment-card">
+        <div class="enrichment-icon">
+          <!-- Briefcase Icon -->
+          <i class="fas fa-briefcase"></i>
+        </div>
+        <h3>Industry Insights</h3>
+        <p>
+          Discover which industries are most interested in your products or
+          services.
+        </p>
+      </div>
+
+      <div class="enrichment-card">
+        <div class="enrichment-icon">
+          <!-- Users Icon -->
+          <i class="fas fa-users"></i>
+        </div>
+        <h3>Audience Profiles</h3>
+        <p>
+          Build comprehensive profiles of who's talking about your brand and
+          why.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- CTA Box -->
+    <div class="enrichment-cta-box">
+      <h2>More Dimensions. Deeper Understanding.</h2>
+      <p>
+        Data enrichment gives you way more dimensions to measure against and
+        understand. Stop guessing who your audience is—know exactly who they
+        are and what drives them.
+      </p>
+      <button class="enrichment-cta-button">See It In Action</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- section 6 -->
+
+<section class="powerful-features-section" id="features" data-aos="fade-up">
+  <div class="powerful-features-container">
+
+    <!-- Badge -->
+    <div class="powerful-features-badge" data-aos="fade-up">
+      <span class="badge-dot"></span>
+      <span>Powerful Features</span>
+    </div>
+
+    <!-- Heading -->
+    <h1 class="powerful-features-title" data-aos="fade-up" data-aos-delay="100">
+      Stop Monitoring and <br />
+      <span>Start Understanding</span>
+    </h1>
+
+    <!-- Description -->
+    <p class="powerful-features-description" data-aos="fade-up" data-aos-delay="200">
+      Data Enrichment and AI completely changes the social media monitoring game.
+      Talk to your data and get exactly the kind of multi-dimensional answers you
+      need from your monitoring tool.
+    </p>
+
+    <!-- Cards -->
+    <div class="powerful-features-grid">
+
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="feature-icon">
+          <i class="fas fa-magnifying-glass"></i>
+        </div>
+        <h3>SmartSearch Technology</h3>
+        <p>
+          Our proprietary search engine scans billions of social posts in
+          real-time, finding exactly what matters to your brand.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-bullseye"></i>
+        </div>
+        <h3>Real-Time Monitoring</h3>
+        <p>
+          Track conversations as they happen across Twitter, Instagram,
+          LinkedIn, TikTok, Reddit, and more.
+        </p>
+      </div>
+
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+        <div class="feature-icon">
+          <i class="fas fa-brain"></i>
+        </div>
+        <h3>AI-Powered Insights</h3>
+        <p>
+          Advanced machine learning extracts sentiment, trends, and actionable
+          insights from massive data streams.
+        </p>
+      </div>
+
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
+        <div class="feature-icon">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <h3>Advanced Analytics</h3>
+        <p>
+          Beautiful dashboards and reports that turn complex data into clear,
+          strategic decisions.
+        </p>
+      </div>
+
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="700">
+        <div class="feature-icon">
+          <i class="fas fa-globe"></i>
+        </div>
+        <h3>Global Coverage</h3>
+        <p>
+          Monitor conversations in 100+ languages across every major social platform worldwide.
+        </p>
+      </div>
+
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="800">
+        <div class="feature-icon">
+          <i class="fas fa-shield"></i>
+        </div>
+        <h3>Enterprise Security</h3>
+        <p>
+          SOC 2 compliant with end-to-end encryption. Your data stays protected.
+        </p>
+      </div>
+
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="900">
+        <div class="feature-icon">
+          <i class="fas fa-bell"></i>
+        </div>
+        <h3>Instant Alerts</h3>
+        <p>
+          Get notified immediately when important conversations happen or sentiment shifts.
+        </p>
+      </div>
+
+      <div class="feature-card" data-aos="fade-up" data-aos-delay="1000">
+        <div class="feature-icon">
+          <i class="fas fa-exclamation-triangle"></i>
+        </div>
+        <h3>Crisis Detection</h3>
+        <p>
+          AI automatically detects potential PR crises before they escalate, giving you time to respond.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- section 7 -->
+  <section class="process-section" id="how-it-works" data-aos="fade-up">
+
+    <!-- HEADER -->
+    <div class="process-header" data-aos="fade-up">
+      <span class="process-badge">How It Works</span>
+      <h1 class="process-title" data-aos="fade-up" data-aos-delay="100">From Data to Insights</h1>
+      <p class="process-subtitle" data-aos="fade-up" data-aos-delay="200">In Five Simple Steps</p>
+    </div>
+
+    <!-- TIMELINE -->
+    <div class="timeline-container" data-aos="fade-up" data-aos-delay="300">
+
+      <div class="timeline-line"></div>
+
+      <!-- STEP 1 -->
+      <div class="timeline-card card-left">
+        <div class="card-icon"><i class="fas fa-search"></i></div>
+        <h3 class="card-title">Set Your Topics</h3>
+        <p class="card-text">
+          Define the keywords, brands, and topics you want to monitor.
+          Our SmartSearch understands context and intent.
+        </p>
+      </div>
+      <div class="timeline-step">
+        <div class="step-circle">1</div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="timeline-step">
+        <div class="step-circle">2</div>
+      </div>
+      <div class="timeline-card card-right">
+        <div class="card-icon"><i class="fas fa-robot"></i></div>
+        <h3 class="card-title">AI Analyzes Everything</h3>
+        <p class="card-text">
+          Our AI scans every major social platform in real-time,
+          processing millions of posts per second.
+        </p>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="timeline-card card-left">
+        <div class="card-icon"><i class="fas fa-puzzle-piece"></i></div>
+        <h3 class="card-title">Data Enrichment</h3>
+        <p class="card-text">
+          We automatically enrich every user that posts about your
+          brand or topic with over 47+ rich data points.
+        </p>
+      </div>
+      <div class="timeline-step">
+        <div class="step-circle">3</div>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="timeline-step">
+        <div class="step-circle">4</div>
+      </div>
+      <div class="timeline-card card-right">
+        <div class="card-icon"><i class="fas fa-lightbulb"></i></div>
+        <h3 class="card-title">Extract Insights</h3>
+        <p class="card-text">
+          Advanced NLP identifies sentiment, trends, influencers,
+          and emerging conversations automatically.
+        </p>
+      </div>
+
+      <!-- STEP 5 -->
+      <div class="timeline-card card-left">
+        <div class="card-icon"><i class="fas fa-rocket"></i></div>
+        <h3 class="card-title">Take Action</h3>
+        <p class="card-text">
+          Get alerts, reports, and recommendations that help you
+          make strategic decisions faster.
+        </p>
+      </div>
+      <div class="timeline-step">
+        <div class="step-circle">5</div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- section 8 -->
+   <div class="pricing-page-body" id="pricing" data-aos="fade-up">
+
+  <section class="pricing-section">
+
+    <!-- HEADER -->
+    <div class="pricing-header" data-aos="fade-up">
+      <h1 class="pricing-title" data-aos="fade-up" data-aos-delay="100">
+        Plans That Scale<br>
+        <span class="pricing-title-highlight">With Your Business</span>
+      </h1>
+      <p class="pricing-subtitle" data-aos="fade-up" data-aos-delay="200">
+        No hidden fees. No surprises. Cancel anytime.
+      </p>
+    </div>
+
+    <!-- PRICING GRID -->
+    <div class="pricing-grid" data-aos="fade-up" data-aos-delay="300">
+
+      <!-- STARTER -->
+      <div class="pricing-card" data-aos="fade-up" data-aos-delay="400">
+        <span class="plan-label">STARTER</span>
+        <h2 class="plan-title">Starter</h2>
+        <div class="plan-price">$499<span>/month</span></div>
+        <p class="plan-description">
+          Perfect for small teams getting started with social monitoring
+        </p>
+
+        <ul class="plan-features">
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Up to 5 topics tracked</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>10,000 mentions/month</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Basic sentiment analysis</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Email alerts</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>7-day data history</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Standard support</li>
+        </ul>
+
+        <button class="plan-button button-primary">Get Started</button>
+      </div>
+
+      <!-- PROFESSIONAL -->
+      <div class="pricing-card pricing-card-highlight" data-aos="fade-up" data-aos-delay="500">
+        <div class="pricing-badge"><i class="fas fa-star"></i> MOST POPULAR</div>
+
+        <span class="plan-label">PROFESSIONAL</span>
+        <h2 class="plan-title">Professional</h2>
+        <div class="plan-price">$1,499<span>/month</span></div>
+        <p class="plan-description">
+          Ideal for growing companies needing deeper insights
+        </p>
+
+        <ul class="plan-features">
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Up to 25 topics tracked</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>100,000 mentions/month</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Advanced AI insights</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Real-time alerts</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>90-day data history</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Priority support</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Custom reports</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>API access</li>
+        </ul>
+
+        <button class="plan-button">Start Free Trial</button>
+      </div>
+
+      <!-- ENTERPRISE -->
+      <div class="pricing-card" data-aos="fade-up" data-aos-delay="600">
+        <span class="plan-label">ENTERPRISE</span>
+        <h2 class="plan-title">Enterprise</h2>
+        <div class="plan-price">Custom</div>
+        <p class="plan-description">
+          For organizations requiring unlimited scale and custom solutions
+        </p>
+
+        <ul class="plan-features">
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Unlimited topics</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Unlimited mentions</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Custom AI models</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>White-label options</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Unlimited data history</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Dedicated support</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>Custom integrations</li>
+          <li class="plan-feature-item"><span class="feature-check"><i class="fas fa-check"></i></span>SLA guarantee</li>
+        </ul>
+
+        <button class="plan-button button-primary">Contact Sales</button>
+      </div>
+
+    </div>
+
+  </section>
+</div>
+
+<!-- section 9 -->
+ <div class="testimonial-page-body" id="testimonials" data-aos="fade-up">
+
+  <section class="testimonial-section">
+
+    <!-- HEADER -->
+    <div class="testimonial-header" data-aos="fade-up">
+      <div class="testimonial-badge" data-aos="fade-up">
+        <i class="fas fa-users"></i> Customer Stories
+      </div>
+
+      <h1 class="testimonial-title" data-aos="fade-up" data-aos-delay="100">
+        Loved by Marketing<br>
+        <span class="testimonial-title-highlight">Teams Worldwide</span>
+      </h1>
+    </div>
+
+    <!-- TESTIMONIALS -->
+    <div class="testimonial-grid" data-aos="fade-up" data-aos-delay="200">
+
+      <!-- CARD 1 -->
+      <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+        <div>
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">
+            "Data Dive transformed how we monitor our brand. We caught a
+            potential PR crisis 6 hours before it would have gone viral.
+            The AI insights are game-changing."
+          </p>
+        </div>
+
+        <div class="testimonial-author">
+          <img class="author-avatar" src="https://i.pravatar.cc/100?img=32" alt="Sarah Chen">
+          <div class="author-info">
+            <span class="author-name">Sarah Chen</span>
+            <span class="author-role">VP of Marketing, TechFlow Inc</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="testimonial-card" data-aos="fade-up" data-aos-delay="400">
+        <div>
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">
+            "The SmartSearch technology is unlike anything else. It understands
+            context in a way that saves us hours of manual filtering.
+            Worth every penny."
+          </p>
+        </div>
+
+        <div class="testimonial-author">
+          <img class="author-avatar" src="https://i.pravatar.cc/100?img=12" alt="Michael Rodriguez">
+          <div class="author-info">
+            <span class="author-name">Michael Rodriguez</span>
+            <span class="author-role">
+              Social Media Director, Global Brands Co
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="testimonial-card" data-aos="fade-up" data-aos-delay="500">
+        <div>
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">
+            "We switched from a competitor and immediately saw the difference.
+            Real-time monitoring across all platforms with actual actionable
+            insights. Incredible."
+          </p>
+        </div>
+
+        <div class="testimonial-author">
+          <img class="author-avatar" src="https://i.pravatar.cc/100?img=47" alt="Emily Watson">
+          <div class="author-info">
+            <span class="author-name">Emily Watson</span>
+            <span class="author-role">
+              Head of Communications, Innovate Labs
+            </span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+</div>
+
+<!-- section 10 -->
+
+<div class="cta-page-body" data-aos="fade-up">
+
+  <section class="cta-section" data-aos="fade-up">
+
+    <div class="cta-container" data-aos="fade-up">
+
+      <h1 class="cta-title" data-aos="fade-up" data-aos-delay="100">
+        Ready to Transform Your<br>
+        Social Media Strategy?
+      </h1>
+
+      <p class="cta-description" data-aos="fade-up" data-aos-delay="200">
+        Join hundreds of companies using Data Dive to monitor, analyze,
+        and act on social media intelligence in real-time.
+      </p>
+
+      <button class="cta-button" data-aos="fade-up" data-aos-delay="300">
+        Book a Demo
+        <span class="cta-button-arrow"><i class="fas fa-arrow-right"></i></span>
+      </button>
+
+      <div class="cta-info" data-aos="fade-up" data-aos-delay="400">
+        <div class="cta-info-item">
+          <span class="cta-check"><i class="fas fa-check"></i></span>
+          <span>Free setup support</span>
+        </div>
+
+        <div class="cta-info-item">
+          <span class="cta-check"><i class="fas fa-check"></i></span>
+          <span>No credit card required</span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+</div>
+
+
+<!-- footer -->
+
+<div class="footer-page-body">
+
+  <footer class="site-footer">
+
+    <div class="footer-container">
+
+      <!-- TOP -->
+      <div class="footer-top">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">D</div>
+            <div>
+              <div class="footer-logo-text">DataDiveAI</div>
+              <div class="footer-powered">powered by SHP</div>
+            </div>
+          </div>
+
+          <p class="footer-description">
+            Where artificial intelligence meets social media monitoring.
+          </p>
+        </div>
+
+        <!-- PRODUCT -->
+        <div class="footer-column">
+          <div class="footer-column-title">Product</div>
+          <a class="footer-link" href="#">Features</a>
+          <a class="footer-link" href="#">Pricing</a>
+          <a class="footer-link" href="#">Sandbox</a>
+        </div>
+
+        <!-- COMPANY -->
+        <div class="footer-column">
+          <div class="footer-column-title">Company</div>
+          <a class="footer-link" href="#">About</a>
+          <a class="footer-link" href="./pages/blogs.html">Blog</a>
+          <a class="footer-link" href="#">Contact</a>
+        </div>
+
+        <!-- LEGAL -->
+        <div class="footer-column">
+          <div class="footer-column-title">Legal</div>
+          <a class="footer-link" href="#">Privacy Policy</a>
+          <a class="footer-link" href="#">Terms of Service</a>
+          <a class="footer-link" href="#">Cookie Policy</a>
+        </div>
+
+      </div>
+
+      <!-- DIVIDER -->
+      <div class="footer-divider"></div>
+
+      <!-- BOTTOM -->
+      <div class="footer-bottom">
+
+        <div class="footer-copyright">
+          © 2024 Data Dive AI. All rights reserved.
+        </div>
+
+        <div class="footer-social">
+          <a href="#" class="social-icon"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</div>
+
+
+<script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    easing: 'ease-in-out',
+    once: false,
+    mirror: true,
+    offset: 100
+  });
+</script>
+</body>
+</html>

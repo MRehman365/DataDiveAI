@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insights & Resources</title>
+     <link rel="stylesheet" href="../css/style.css"/>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+
+    /* ===== CONTAINER ===== */
+    .blog-section {
+      max-width: 1300px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    /* ===== HEADER ===== */
+    .blog-header {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 70px;
+    }
+
+    .blog-title {
+      font-size: 48px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .blog-title span {
+      color: #3b5bfd;
+    }
+
+    .blog-subtitle {
+      margin-top: 14px;
+      font-size: 18px;
+      color: #475569;
+      line-height: 1.7;
+    }
+
+    /* ===== GRID ===== */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    /* ===== CARD ===== */
+    .blog-card {
+      background: #ffffff;
+      border-radius: 18px;
+      border: 1px solid #e2e8f0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+    }
+
+    /* ===== IMAGE ===== */
+    .blog-image-wrapper {
+      position: relative;
+      height: 210px;
+      overflow: hidden;
+    }
+
+    .blog-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .blog-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(255,255,255,0.9);
+      color: #3b5bfd;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    /* ===== CONTENT ===== */
+    .blog-content {
+      padding: 22px 22px 18px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .blog-meta {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 13px;
+      color: #64748b;
+      margin-bottom: 12px;
+    }
+
+    .blog-meta i {
+      color: #3b5bfd;
+      margin-right: 4px;
+    }
+
+    .blog-title-card {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 10px;
+    }
+
+    .blog-excerpt {
+      font-size: 15px;
+      color: #475569;
+      line-height: 1.7;
+      margin-bottom: auto;
+    }
+
+    /* ===== FOOTER ===== */
+    .blog-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .blog-author {
+      font-size: 14px;
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    .blog-arrow {
+      font-size: 20px;
+      color: #3b5bfd;
+      transition: transform 0.2s ease;
+    }
+
+    .blog-card:hover .blog-arrow {
+      transform: translateX(4px);
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .blog-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .blog-title {
+        font-size: 38px;
+      }
+    }
+  </style>
+</head>
+
+<body class="blog-page-body">
+
+        <header class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">D</div>
+        <div>
+          <strong>DataDiveAI</strong>
+          <span>powered by SHP</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#sandbox">Sandbox</a>
+      </nav>
+
+      <a href="#" class="btn-demo">Book a Demo</a>
+
+      <!-- Hamburger Menu -->
+      <button class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#sandbox">Sandbox</a>
+      <a href="#" class="btn-demo">Book a Demo</a>
+    </nav>
+  </header>
+
+  <section class="blog-section">
+
+    <!-- HEADER -->
+    <div class="blog-header">
+      <h1 class="blog-title">Insights & <span>Resources</span></h1>
+      <p class="blog-subtitle">
+        Expert perspectives on social intelligence, AI technology, and data-driven strategies
+      </p>
+    </div>
+
+    <!-- GRID -->
+    <div class="blog-grid">
+
+      <!-- CARD 1 -->
+      <a href="./article.html?id=1" style="text-decoration: none; color: inherit;">
+        <article class="blog-card">
+        <div class="blog-image-wrapper">
+          <img class="blog-image" src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01" alt="AI" />
+          <span class="blog-badge">AI & Technology</span>
+        </div>
+
+        <div class="blog-content">
+          <div class="blog-meta">
+            <span><i class="fas fa-calendar"></i> Jan 28, 2026</span>
+            <span><i class="fas fa-clock"></i> 5 min read</span>
+          </div>
+
+          <h3 class="blog-title-card">
+            The Future of Social Intelligence: AI-Powered Insights
+          </h3>
+
+          <p class="blog-excerpt">
+            Discover how artificial intelligence is revolutionizing the way businesses monitor and analyze social media conversations.
+          </p>
+
+          <div class="blog-footer">
+            <span class="blog-author">Sarah Chen</span>
+            <span class="blog-arrow"><i class="fas fa-arrow-right"></i></span>
+          </div>
+        </div>
+      </article>
+      </a>
+
+      <!-- CARD 2 -->
+      <a href="./article.html?id=2" style="text-decoration: none; color: inherit;">
+        <article class="blog-card">
+        <div class="blog-image-wrapper">
+          <img class="blog-image" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="Case Study" />
+          <span class="blog-badge">Case Study</span>
+        </div>
+
+        <div class="blog-content">
+          <div class="blog-meta">
+            <span><i class="fas fa-calendar"></i> Jan 25, 2026</span>
+            <span><i class="fas fa-clock"></i> 7 min read</span>
+          </div>
+
+          <h3 class="blog-title-card">
+            Crisis Management in Real-Time: A Case Study
+          </h3>
+
+          <p class="blog-excerpt">
+            Learn how leading brands leverage real-time monitoring to protect their reputation and respond to crises instantly.
+          </p>
+
+          <div class="blog-footer">
+            <span class="blog-author">Michael Rodriguez</span>
+            <span class="blog-arrow"><i class="fas fa-arrow-right"></i></span>
+          </div>
+        </div>
+      </article>
+      </a>
+
+      <!-- CARD 3 -->
+      <a href="./article.html?id=3" style="text-decoration: none; color: inherit;">
+        <article class="blog-card">
+        <div class="blog-image-wrapper">
+          <img class="blog-image" src="https://images.unsplash.com/photo-1551836022-d5d88e9218df" alt="Analytics" />
+          <span class="blog-badge">Analytics</span>
+        </div>
+
+        <div class="blog-content">
+          <div class="blog-meta">
+            <span><i class="fas fa-calendar"></i> Jan 22, 2026</span>
+            <span><i class="fas fa-clock"></i> 6 min read</span>
+          </div>
+
+          <h3 class="blog-title-card">
+            Understanding Sentiment Analysis: Beyond Positive and Negative
+          </h3>
+
+          <p class="blog-excerpt">
+            Dive deep into the nuances of sentiment analysis and how it can provide actionable insights for your business.
+          </p>
+
+          <div class="blog-footer">
+            <span class="blog-author">Emma Thompson</span>
+            <span class="blog-arrow"><i class="fas fa-arrow-right"></i></span>
+          </div>
+        </div>
+      </article>
+      </a>
+
+    </div>
+  </section>
+
+  <div class="footer-page-body">
+
+  <footer class="site-footer">
+
+    <div class="footer-container">
+
+      <!-- TOP -->
+      <div class="footer-top">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon">D</div>
+            <div>
+              <div class="footer-logo-text">DataDiveAI</div>
+              <div class="footer-powered">powered by SHP</div>
+            </div>
+          </div>
+
+          <p class="footer-description">
+            Where artificial intelligence meets social media monitoring.
+          </p>
+        </div>
+
+        <!-- PRODUCT -->
+        <div class="footer-column">
+          <div class="footer-column-title">Product</div>
+          <a class="footer-link" href="#">Features</a>
+          <a class="footer-link" href="#">Pricing</a>
+          <a class="footer-link" href="#">Sandbox</a>
+        </div>
+
+        <!-- COMPANY -->
+        <div class="footer-column">
+          <div class="footer-column-title">Company</div>
+          <a class="footer-link" href="#">About</a>
+          <a class="footer-link" href="./pages/blogs.html">Blog</a>
+          <a class="footer-link" href="#">Contact</a>
+        </div>
+
+        <!-- LEGAL -->
+        <div class="footer-column">
+          <div class="footer-column-title">Legal</div>
+          <a class="footer-link" href="#">Privacy Policy</a>
+          <a class="footer-link" href="#">Terms of Service</a>
+          <a class="footer-link" href="#">Cookie Policy</a>
+        </div>
+
+      </div>
+
+      <!-- DIVIDER -->
+      <div class="footer-divider"></div>
+
+      <!-- BOTTOM -->
+      <div class="footer-bottom">
+
+        <div class="footer-copyright">
+          © 2024 Data Dive AI. All rights reserved.
+        </div>
+
+        <div class="footer-social">
+          <a href="#" class="social-icon"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</div>
+
+</body>
+</html>
